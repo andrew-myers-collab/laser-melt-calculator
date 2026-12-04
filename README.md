@@ -4,6 +4,8 @@
 
 # laser-melt-calculator
 
+[![ci](https://github.com/andrew-myers-collab/laser-melt-calculator/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/laser-melt-calculator/actions/workflows/ci.yml)
+
 ## Problem
 
 Students and new process engineers often mix units and definitions when they compare laser melting cases, so
@@ -137,7 +139,7 @@ to) in the `note` column. The tool does not check that a value is physically rig
 
 ## Human verification status
 
-A person has not yet checked this tool. Before the repository is public, a person must:
+A person has not yet checked this tool. These checks are open:
 - Check rules 3, 4, 5, and 12 against the cited papers. Confirm the h_s definition and the w convention.
 - Recalculate C01 by hand or in a spreadsheet. Confirm all 13 values.
 - Read the WARNING and this safety text with a laser safety officer or a qualified teacher.
